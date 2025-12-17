@@ -1,0 +1,5 @@
+.chainlit/
+.files/
+.idea/
+__pycache__/
+.env
